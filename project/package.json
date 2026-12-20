@@ -1,0 +1,24 @@
+{
+  "name": "the-m5-experience",
+  "private": true,
+  "version": "0.1.0",
+  "description": "THE M5 EXPERIENCE — Interactive 3D BMW M5 G90 (2024) Showroom & Ownership Experience",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}
